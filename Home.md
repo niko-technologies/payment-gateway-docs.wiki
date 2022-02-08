@@ -12,6 +12,6 @@ Table of contents
   * [Info](Transactions-Info)
   * [Webhooks](Transactions-Webhooks)
   * [P2P](Transactions-P2P)
-* [Withdrawals](Withdrawals.md)
+* [Withdrawals](Withdrawals)
 * [Common](Common)
 * [Enums](Enums)
