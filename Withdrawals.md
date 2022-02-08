@@ -1,5 +1,3 @@
-# Withdrawals
-
 ## List withdrawals
 
 ```http
