@@ -1,10 +1,13 @@
 ## List withdrawals
 
+Request:
+
 ```http
 GET /v1/withdrawals
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 Content-Type: application/json
 ```
+Response:
 
 ```json
 {
@@ -45,11 +48,15 @@ Content-Type: application/json
 | createdAt             | withdrawal creation iso date string                                         | string        |
 | rejectReason          | json array of reject reasons                                                | string        |
 
+Request:
+
 ```http
 GET /v1/withdrawals/{{id}}
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 Content-Type: application/json
 ```
+
+Response:
 
 ```json
 {
