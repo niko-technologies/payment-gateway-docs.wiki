@@ -7,6 +7,7 @@ GET /v1/withdrawals
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 Content-Type: application/json
 ```
+
 Response:
 
 ```json
@@ -18,6 +19,7 @@ Response:
       "currencyCode": "UAH",
       "fee": null,
       "status": "completed",
+      "identifier": null,
       "notes": null,
       "type": "auto-card",
       "requisites": {
@@ -47,6 +49,7 @@ Response:
 | requisites.cardNumber | Card number for auto-card withdrawal                                        | string        |
 | createdAt             | withdrawal creation iso date string                                         | string        |
 | rejectReason          | json array of reject reasons                                                | string        |
+| identifier            | uniq transaction identifier in your system (optional)                       | string        |
 
 Request:
 
@@ -65,6 +68,53 @@ Response:
   "currencyCode": "UAH",
   "fee": null,
   "status": "completed",
+  "identifier": "ahrah6PhahF6zeiteechuaka",
+  "notes": null,
+  "type": "auto-card",
+  "requisites": {
+    "cardNumber": "4111111111111111"
+  },
+  "rejectReason": null,
+  "updatedAt": "2022-02-04T15:13:15.811Z",
+  "createdAt": "2022-02-04T15:13:01.027Z"
+}
+```
+
+## Get withdrawal by identifier (if you send it)
+
+| Param                 | Description                                                                 | Type          |
+| --------------------- | --------------------------------------------------------------------------- | ------------- |
+| id                    | id in securepaycard                                                         | string        |
+| amount                | amount in specified currency code                                           | number(float) |
+| currencyCode          | withdrawal currency `UAH`                                                   | string        |
+| fee                   | fee amount                                                                  | number(float) |
+| status                | Withdrawal status. Enum [Withdrawal statuses](Enums.md#Withdrawal statuses) | string        |
+| notes                 | Additional info about withdrawal provided by partner                        | string        |
+| type                  | Withdrawal types. Enum [Withdrawal types](Enums.md#Withdrawal types)        | string        |
+| requisites            | Object with additional parameters depends on withdrawal type                | string        |
+| requisites.cardNumber | Card number for auto-card withdrawal                                        | string        |
+| createdAt             | withdrawal creation iso date string                                         | string        |
+| rejectReason          | json array of reject reasons                                                | string        |
+| identifier            | uniq transaction identifier in your system (optional)                       | string        |
+
+Request:
+
+```http
+GET /v1/withdrawals/by-identifier/{{identifier}}
+Authorization: Bearer {{YOUR_PUBLIC_KEY}}
+Content-Type: application/json
+```
+
+Response:
+
+```json
+{
+  "id": "646123f2-fa78-47a6-babd-f39f63bc82b0",
+  "amount": 100,
+  "currencyCode": "UAH",
+  "fee": null,
+  "status": "completed",
+  "identifier": "ahrah6PhahF6zeiteechuaka",
   "notes": null,
   "type": "auto-card",
   "requisites": {
@@ -78,13 +128,14 @@ Response:
 
 ## Create withdrawals
 
-| param                 | description                                       | type          |
-| --------------------- | ------------------------------------------------- | ------------- |
-| amount                | withdrawal amount                                 | number(float) |
-| currencyCode          | withdrawal currency                               | string        |
-| type                  | Withdrawal types for not use only `auto-card`     | string        |
-| requisites            | json object for withdrawal requisites             | object        |
-| requisites.cardNumber | card number for funding. Required for `auto-card` | string        |
+| param                 | description                                           | type          |
+| --------------------- | ----------------------------------------------------- | ------------- |
+| amount                | withdrawal amount                                     | number(float) |
+| currencyCode          | withdrawal currency                                   | string        |
+| type                  | Withdrawal types for not use only `auto-card`         | string        |
+| requisites            | json object for withdrawal requisites                 | object        |
+| requisites.cardNumber | card number for funding. Required for `auto-card`     | string        |
+| identifier            | uniq transaction identifier in your system (optional) | string        |
 
 Request:
 
@@ -99,6 +150,7 @@ Content-type: application/json
   "amount": 100,
   "currencyCode":"UAH",
   "type":"auto-card",
+  "identifier": "ahrah6PhahF6zeiteechuaka",
   "requisites": {
     "cardNumber":"4111111111111111",
   }
@@ -116,6 +168,7 @@ Response:
   "status": "initial",
   "notes": null,
   "type": "auto-card",
+  "identifier": "ahrah6PhahF6zeiteechuaka",
   "requisites": {
     "cardNumber": "4111111111111111"
   },
