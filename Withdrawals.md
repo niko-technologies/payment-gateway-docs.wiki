@@ -80,7 +80,7 @@ Response:
 }
 ```
 
-## Get withdrawal by identifier (if you send it)
+## Get withdrawal by identifier (if you sending it)
 
 | Param                 | Description                                                                 | Type          |
 | --------------------- | --------------------------------------------------------------------------- | ------------- |
