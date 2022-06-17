@@ -6,12 +6,13 @@ Niko Technologies payment gateway docs
 
 Table of contents
 
-* [Authorization](Authorization)
-* Transactions
-  * [Widget](Transactions-Widget)
-  * [Info](Transactions-Info)
-  * [Webhooks](Transactions-Webhooks)
-  * [P2P](Transactions-P2P)
-* [Withdrawals](Withdrawals)
-* [Common](Common)
-* [Enums](Enums)
+- [Authorization](Authorization)
+- Transactions
+  - [Widget](Transactions-Widget)
+  - [H2H](Transactions-H2H)
+  - [Info](Transactions-Info)
+  - [Webhooks](Transactions-Webhooks)
+  - [P2P](Transactions-P2P)
+- [Withdrawals](Withdrawals)
+- [Common](Common)
+- [Enums](Enums)
