@@ -18,6 +18,7 @@
 | ----------- |
 | payment     |
 | forward-p2p |
+| auth        |
 
 ## Transaction confirmation statuses
 
