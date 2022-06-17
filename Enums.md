@@ -2,13 +2,15 @@
 
 ## Transaction statuses
 
-| Status     | Description                                      |
-| ---------- | ------------------------------------------------ |
-| initial    | Default status when transaction created.         |
-| processing | Transaction is being processed.                  |
-| failed     | Transaction processing failed (final).           |
-| expired    | Time for transaction processing expired (final). |
-| success    | Transaction processed successfully (final).      |
+| Status       | Description                                      |
+| ------------ | ------------------------------------------------ |
+| initial      | Default status when transaction created.         |
+| processing   | Transaction is being processed.                  |
+| failed       | Transaction processing failed (final).           |
+| expired      | Time for transaction processing expired (final). |
+| success      | Transaction processed successfully (final).      |
+| verification | Need to finish challenge flow verification       |
+| reversed     | if funds after success was returned to client    |
 
 ## Transaction types
 
