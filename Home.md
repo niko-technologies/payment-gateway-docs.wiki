@@ -9,7 +9,7 @@ Table of contents
 - [Authorization](Authorization)
 - Transactions
   - [Widget](Transactions-Widget)
-  - [H2H](Transactions-H2H)
+  - [H2H integration](Transactions-H2H)
   - [Info](Transactions-Info)
   - [Webhooks](Transactions-Webhooks)
   - [P2P](Transactions-P2P)
