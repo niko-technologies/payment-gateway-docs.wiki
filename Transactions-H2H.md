@@ -7,6 +7,7 @@ Request:
 ```http
 POST /v1/transactions
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
+X-Signature: {{CALCULATED_SIGNATURE}}
 Content-type: application/json
 
 {
