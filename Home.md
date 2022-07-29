@@ -13,6 +13,7 @@ Table of contents
   - [Info](Transactions-Info)
   - [Webhooks](Transactions-Webhooks)
   - [P2P](Transactions-P2P)
+  - [Checkout](Transactions-Checkout)
 - [Withdrawals](Withdrawals)
 - [Common](Common)
 - [Enums](Enums)
