@@ -14,6 +14,8 @@ Table of contents
   - [Webhooks](Transactions-Webhooks)
   - [P2P](Transactions-P2P)
   - [Checkout](Transactions-Checkout)
-- [Withdrawals](Withdrawals)
+- Withdrawals
+  - [Withdrawals](Withdrawals)
+  - [Webhook](Withdrawals-Webhook)
 - [Common](Common)
 - [Enums](Enums)
