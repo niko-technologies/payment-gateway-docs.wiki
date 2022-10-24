@@ -31,7 +31,7 @@
 Request:
 
 ```http
-POST /v1/transactions/{{OUR_TRANSACTION_ID}}
+GET /v1/transactions/{{OUR_TRANSACTION_ID}}
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 Content-type: application/json
 ```
