@@ -32,14 +32,14 @@ Content-type: application/json
 		"javaEnabled":    false
 	},
 	"client":          {
-		"email": "shurik045@gmail.com", // must be the same for same card
-		"phone": "+48508603852" // must be the same for same card
+		"email": "test@gmail.com", // must be the same for same card
+		"phone": "+48111222333" // must be the same for same card
 	},
 	"card":            {
-		"pan":            "413417******5380",
+		"pan":            "4131111111111111",
 		"expiryMonth":    10,
 		"expiryYear":     25,
-		"cvv":            "992",
+		"cvv":            "111",
 		"addressLine1":   "Some street 4",
 		"addressLine2":   "5",
 		"addressLine3":   "",
