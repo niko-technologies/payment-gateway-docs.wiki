@@ -76,7 +76,8 @@ Response:
 | orderId                | string        | ✔️       | Your uniq transaction identification (must be uniq per terminal)                                            |
 | redirectUrl            | string        | ✔️       | Redirect url for all transaction statuses   
 |          
-| customerIp             | string        | ✔️       | Redirect url for all transaction statuses                                                          |
+| customerIp             | string        | ✔️       | Customer IP
+|                                                          
 | failRedirectUrl        | string        | ❌       | Redirect url for failed transaction (optional)                                                              |
 | browser                | object        | ✔️       | An object of browser characteristics                                                                        |
 | browser.acceptHeader   | string        | ✔️       | The customer's browser Accept header                                                                        |
