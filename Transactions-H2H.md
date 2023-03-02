@@ -67,45 +67,43 @@ Response:
 
 ## Request fields
 
-| name                   | type          | required | description                                                                                                 |
-| ---------------------- | ------------- | -------- | ----------------------------------------------------------------------------------------------------------- |
-| amount                 | number(float) | ✔️       | Charged amount                                                                                              |
-| currencyCode           | string(3)     | ✔️       | Currency code `UAH`,`USD`,`EUR`                                                                             |
-| locale                 | string        | ❌       | Optional need for widget integration                                                                        |
-| type                   | string        | ✔️       | for now just send `auth`                                                                                    |
-| orderId                | string        | ✔️       | Your uniq transaction identification (must be uniq per terminal)                                            |
-| redirectUrl            | string        | ✔️       | Redirect url for all transaction statuses   
-|          
-| customerIp             | string        | ✔️       | Customer IP
-|                                                          
-| failRedirectUrl        | string        | ❌       | Redirect url for failed transaction (optional)                                                              |
-| browser                | object        | ✔️       | An object of browser characteristics                                                                        |
-| browser.acceptHeader   | string        | ✔️       | The customer's browser Accept header                                                                        |
-| browser.userAgent      | string        | ✔️       | The customer's browser userAgent string                                                                     |
-| browser.language       | string        | ✔️       | The customer's browser language setting                                                                     |
-| browser.timeZoneOffset | number        | ✔️       | The customer's timezone offset from UTC in minutes                                                          |
-| browser.colorDepth     | number        | ✔️       | The color depth of the customer's browser                                                                   |
-| browser.screenHeight   | number        | ✔️       | The screen height of the customer's browser                                                                 |
-| browser.screenWidth    | number        | ✔️       | The screen width of the customer's browser                                                                  |
-| browser.windowHeight   | number        | ✔️       | The window height of the customer's browser                                                                 |
-| browser.windowWidth    | number        | ✔️       | The screen width of the customer's browser                                                                  |
+| name                   | type          | required | description                                                                                             |
+| ---------------------- | ------------- | -------- |---------------------------------------------------------------------------------------------------------|
+| amount                 | number(float) | ✔️       | Charged amount                                                                                          |
+| currencyCode           | string(3)     | ✔️       | Currency code `UAH`,`USD`,`EUR`                                                                         |
+| locale                 | string        | ❌       | Optional need for widget integration                                                                    |
+| type                   | string        | ✔️       | for now just send `auth`                                                                                |
+| orderId                | string        | ✔️       | Your uniq transaction identification (must be uniq per terminal)                                        |
+| redirectUrl            | string        | ✔️       | Redirect url for all transaction statuses                                                               |
+| customerIp             | string        | ✔️       | Customer IP                                                                                             |
+| failRedirectUrl        | string        | ❌       | Redirect url for failed transaction (optional)                                                          |
+| browser                | object        | ✔️       | An object of browser characteristics                                                                    |
+| browser.acceptHeader   | string        | ✔️       | The customer's browser Accept header                                                                    |
+| browser.userAgent      | string        | ✔️       | The customer's browser userAgent string                                                                 |
+| browser.language       | string        | ✔️       | The customer's browser language setting                                                                 |
+| browser.timeZoneOffset | number        | ✔️       | The customer's timezone offset from UTC in minutes                                                      |
+| browser.colorDepth     | number        | ✔️       | The color depth of the customer's browser                                                               |
+| browser.screenHeight   | number        | ✔️       | The screen height of the customer's browser                                                             |
+| browser.screenWidth    | number        | ✔️       | The screen width of the customer's browser                                                              |
+| browser.windowHeight   | number        | ✔️       | The window height of the customer's browser                                                             |
+| browser.windowWidth    | number        | ✔️       | The screen width of the customer's browser                                                              |
 | browser.javaEnabled    | boolean       | ✔️       | Is Javascript enabled in the customer's browser (value is returned from the navigator.javaEnabled property) |
-| client                 | object        | ✔️       |                                                                                                             |
-| client.email           | string        | ✔️       | Email (must be the same for same card)                                                                      |
-| client.phone           | string        | ✔️       | Phone number (must be the same for same card)                                                               |
-| card                   | object        | ✔️       |                                                                                                             |
-| card.pan               | string        | ✔️       | The card number                                                                                             |
-| card.expiryMonth       | string        | ✔️       | The expiry month on the card (`09`)                                                                         |
-| card.expiryYear        | string        | ✔️       | The expiry year on the card (`22`)                                                                          |
-| card.cvv               | string        | ✔️       | The card CVV                                                                                                |
-| card.addressLine1      | string        | ✔️       | Address line 1                                                                                              |
-| card.addressLine2      | string        | ✔️       | Address line 2 (if empty send empty string `""`)                                                            |
-| card.addressLine3      | string        | ✔️       | Address line 3 (if empty send empty string `""` )                                                           |
-| card.cardHolderName    | string        | ✔️       | Card holder name                                                                                            |
-| card.city              | string        | ✔️       | City                                                                                                        |
-| card.country           | string        | ✔️       | ISO-3166 alpha2 country code                                                                                |
-| card.postcode          | string        | ✔️       | Postal code                                                                                                 |
-| card.state             | string        | ✔️       | State/Province                                                                                              |
+| client                 | object        | ✔️       |                                                                                                         |
+| client.email           | string        | ✔️       | Email (must be the same for same card)                                                                  |
+| client.phone           | string        | ✔️       | Phone number (must be the same for same card)                                                           |
+| card                   | object        | ✔️       |                                                                                                         |
+| card.pan               | string        | ✔️       | The card number                                                                                         |
+| card.expiryMonth       | string        | ✔️       | The expiry month on the card (`09`)                                                                     |
+| card.expiryYear        | string        | ✔️       | The expiry year on the card (`22`)                                                                      |
+| card.cvv               | string        | ✔️       | The card CVV                                                                                            |
+| card.addressLine1      | string        | ✔️       | Address line 1                                                                                          |
+| card.addressLine2      | string        | ✔️       | Address line 2 (if empty send empty string `""`)                                                        |
+| card.addressLine3      | string        | ✔️       | Address line 3 (if empty send empty string `""` )                                                       |
+| card.cardHolderName    | string        | ✔️       | Card holder name                                                                                        |
+| card.city              | string        | ✔️       | City                                                                                                    |
+| card.country           | string        | ✔️       | ISO-3166 alpha2 country code                                                                            |
+| card.postcode          | string        | ✔️       | Postal code                                                                                             |
+| card.state             | string        | ✔️       | State/Province                                                                                          |
 
 ## Response fields
 
