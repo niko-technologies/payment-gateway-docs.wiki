@@ -38,11 +38,11 @@ Content-type: application/json
     "email": "test@securepaycard.com"
   },
   "payerData": {
-    "addressLine1": "Jana Pawla 2 23/7";
-    "country": "PL";
-    "state": "Warsaw";
-    "city": "Warsaw";
-    "postcode": "40-084";
+    "addressLine1": "Jana Pawla 2 23/7",
+    "country": "PL",
+    "state": "Warsaw",
+    "city": "Warsaw",
+    "postcode": "40-084",
   },
   "amount": 10,
   "currencyCode": "EUR",
