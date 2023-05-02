@@ -8,7 +8,7 @@
 | client           | Client data to connect transaction                                                                                                                    | Client    |        ❌ |
 | client.phone     | Client phone is used as main identifier                                                                                                               | string    |        ❌ |
 | client.email     | Client email is used as secondary identifier and could be omitted                                                                                     | string    |        ❌ |
-| payerData           | Client data to connect transaction                                                                                                                    | PayerData |        ❌ |
+| payerData           | Payer data to connect transaction                                                                                                                    | PayerData |        ❌ |
 | payerData.addressLine1     | Client address                                                                                                                                        | string    |        ✔ |
 | payerData.country     | Client cointry ISO code(2 letters)                                                                                                                    | string    |        ✔ |
 | payerData.state     | Client state(for all countries except USA, Canada, Australia can be a city name)                                                                      | string    |        ✔ |
