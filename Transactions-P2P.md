@@ -124,6 +124,23 @@ Response:
 }
 ```
 
+### Confirm sending funds P2P
+
+Request:
+
+```http
+GET /v1/transactions/{{TRX_ID}}/p2p-confirm
+Authorization: Bearer {{YOUR_PUBLIC_KEY}}
+```
+
+Response:
+
+```json
+{
+  "confirm": true,
+}
+```
+
 ### Get allowed p2p banks
 
 Request:
