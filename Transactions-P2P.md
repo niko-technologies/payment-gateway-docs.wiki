@@ -129,7 +129,7 @@ Response:
 Request:
 
 ```http
-GET /transactions/banks/:currencyCode
+GET /v1/transactions/banks/{{CURRENCY_CODE}}
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 ```
 
