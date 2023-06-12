@@ -129,7 +129,7 @@ Response:
 Request:
 
 ```http
-GET /v1/transactions/{{TRX_ID}}/p2p-confirm
+POST /v1/transactions/{{OUR_TRANSACTION_ID}}/p2p-confirm
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 ```
 
