@@ -123,3 +123,27 @@ Response:
   "updatedAt": "2021-11-04T15:35:15.522Z"
 }
 ```
+
+### Get allowed p2p banks
+
+Request:
+
+```http
+GET /transactions/banks/:currencyCode
+Authorization: Bearer {{YOUR_PUBLIC_KEY}}
+```
+
+Response:
+
+```json
+[
+  {
+    "id": 1,
+    "name": "SecureBank",
+  },
+  {
+    "id": 2,
+    "name": "TestBank",
+  }
+]
+```
