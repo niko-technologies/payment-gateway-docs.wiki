@@ -132,6 +132,11 @@ Request:
 POST /v1/transactions/{{OUR_TRANSACTION_ID}}/p2p-confirm
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 X-Signature: {{CALCULATED_SIGNATURE}}
+content-type: application/json
+
+{
+
+}
 ```
 
 Response:
