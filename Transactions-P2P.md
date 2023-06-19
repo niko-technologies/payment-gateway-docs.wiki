@@ -69,7 +69,8 @@ Response:
 | customerIp             | string        | ✔️       | Customer IP                                                                                                                                                     |
 | failRedirectUrl        | string        | ❌       | Redirect url for failed transaction (optional)                                                                                                                  |
 | confirmationUrl        | string        | ❌       | URL to which webhook with transaction data will be sent. Should be some API handler to perform actions, depends on transaction status or other params(optional) |
-| p2pBank                | any           | ❌      | p2p bank identifier                 
+| p2pBank                | any           | ❌      | p2p bank identifier       
+| p2pBank                | any           | ❌       | P2P bank identifier                                                                                                                    |          
 | browser                | object        | ✔️       | An object of browser characteristics                                                                                                                            |
 | browser.acceptHeader   | string        | ✔️       | The customer's browser Accept header                                                                                                                            |
 | browser.userAgent      | string        | ✔️       | The customer's browser userAgent string                                                                                                                         |
