@@ -83,8 +83,7 @@ Response:
 | client                 | object        | ✔️       |                                                                                                                                                                 |
 | client.email           | string        | ✔️       | Email (must be the same for same card)                                                                                                                          |
 | client.phone           | string        | ✔️       | Phone number (must be the same for same card)                                                                                                                   |
-| card                   | object        | ✔️       |                                                                                                                                                                 |
-| p2pBank                | any           | ❌      | p2p bank identifier                                                                                                                                               |                                                                                                                                 |
+| p2pBank                | any           | ❌      | p2p bank identifier                                                                                                                                               
 
 ## Response fields
 
