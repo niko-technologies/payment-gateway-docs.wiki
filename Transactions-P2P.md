@@ -36,8 +36,8 @@ Content-type: application/json
 		"javaEnabled":    false
 	},
 	"client":          {
-		"email": "test@gmail.com", // must be the same for same card
-		"phone": "+48111222333" // must be the same for same card
+		"email": "test@gmail.com",
+		"phone": "+48111222333"
 	}
 }
 ```
