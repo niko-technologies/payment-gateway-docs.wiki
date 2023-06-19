@@ -7,14 +7,13 @@ Create transaction for charge
 Request:
 
 ```http
-POST /v1/transactions
+POST /v1/transactions/p2p
 Authorization: Bearer {{YOUR_PUBLIC_KEY}}
 X-Signature: {{CALCULATED_SIGNATURE}}
 Content-type: application/json
 
 {
 	"amount":          10,
-	"terminalId":      "73655627-5a96-4979-a24e-8905f380076d",
 	"currencyCode":    "UAH",
 	"locale":          "en",
 	"type":            "p2p",
@@ -85,7 +84,7 @@ Response:
 | client.email           | string        | ✔️       | Email (must be the same for same card)                                                                                                                          |
 | client.phone           | string        | ✔️       | Phone number (must be the same for same card)                                                                                                                   |
 | card                   | object        | ✔️       |                                                                                                                                                                 |
-| p2pBank.               | any           | ❌      | p2p bank identifier                                                                                                                                               |                                                                                                                                 |
+| p2pBank                | any           | ❌      | p2p bank identifier                                                                                                                                               |                                                                                                                                 |
 
 ## Response fields
 
