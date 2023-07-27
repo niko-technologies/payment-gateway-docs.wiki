@@ -4,7 +4,7 @@
 
 | Param            | Description                                                                                                                                           | Type      | Required |
 | ---------------- |-------------------------------------------------------------------------------------------------------------------------------------------------------|-----------| -------: |
-| type             | Transaction type. `payment` used by default. Possible values are: `payment`, `forward-p2p`, `p2p`.                                                           | string    |        ❌ |
+| type             | Transaction type. `payment` used by default. Possible values are: `payment`, `forward-p2p`, `p2p`, `auth`.                                                           | string    |        ✔  |
 | client           | Client data to connect transaction                                                                                                                    | Client    |        ❌ |
 | client.phone     | Client phone is used as main identifier                                                                                                               | string    |        ❌ |
 | client.email     | Client email is used as secondary identifier and could be omitted                                                                                     | string    |        ❌ |
@@ -47,6 +47,7 @@ Content-type: application/json
   },
   "amount": 10,
   "currencyCode": "EUR",
+  "type": "auth",
   "orderId": "c757d923-5deb-4774-80fe-162a19293c2e",
   "redirectUrl": "https://some-partner.securepaycard.com/redirect",
   "confirmationUrl": "https://some-partner.securepaycard.com/confirm"
