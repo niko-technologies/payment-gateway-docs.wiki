@@ -4,7 +4,7 @@
 
 | Param            | Description                                                                                                                                           | Type      | Required |
 | ---------------- |-------------------------------------------------------------------------------------------------------------------------------------------------------|-----------| -------: |
-| type             | Transaction type. `payment` used by default. Possible values are: `payment`, `forward-p2p`, `p2p`, `auth`.                                                           | string    |        ✔  |
+| type             | Transaction type. `payment` used by default. Possible values are: `payment`, `forward-p2p`, `p2p`, `auth`, `open-banking`.                                                           | string    |        ✔  |
 | client           | Client data to connect transaction                                                                                                                    | Client    |        ❌ |
 | client.phone     | Client phone is used as main identifier                                                                                                               | string    |        ❌ |
 | client.email     | Client email is used as secondary identifier and could be omitted                                                                                     | string    |        ❌ |
