@@ -14,6 +14,7 @@
 | payerData.state     | Client state(for all countries except USA, Canada, Australia can be a city name)                                                                      | string    |        ✔ |
 | payerData.city     | Client city                                                                                                                                           | string    |        ✔ |
 | payerData.postcode     | Client post code                                                                                                                                      | string    |        ✔ |
+| payerData.fullName     | Client full name                                                                                                                                  | string    |        ✔ |
 | amount           | Transaction amount                                                                                                                                    | number    |        ✔️ |
 | currencyCode     | Transaction currency code, should be one of available currencies for your account                                                                     | string    |        ✔️ |
 | orderId          | Identifier in your system, should be unique for each transaction. If duplicated identifier is sent, the existing transaction returns                  | string    |        ✔️ |
@@ -44,6 +45,7 @@ Content-type: application/json
     "state": "Warsaw",
     "city": "Warsaw",
     "postcode": "40-084",
+    "fullName": "Jan Kowalski"
   },
   "amount": 10,
   "currencyCode": "EUR",
